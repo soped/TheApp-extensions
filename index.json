@@ -496,6 +496,24 @@
         "requirements": []
       }
     },
+    "pong": {
+      "v1": {
+        "organization": "6a31a00e0aa1a675651ab1b0",
+        "app": "pong",
+        "published_at": "2026-12-04T19:57:45Z",
+        "checksum": "2753f31e0036f7230dd85c687568d372331cf31bfa53c1b731222113db05ad41",
+        "api": [],
+        "services": [],
+        "widgets": [
+          {
+            "widget": "pong-game",
+            "title": "Pong",
+            "description": "Full-page Pong: 1 player against a beatable computer or 2 players on one device. Keyboard (W/S, arrows) and touch drag, first to 11 wins, pause (P/Esc) and Web Audio beeps (M mutes)."
+          }
+        ],
+        "requirements": []
+      }
+    },
     "text": {
       "v1": {
         "organization": null,

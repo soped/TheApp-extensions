@@ -1,0 +1,6 @@
+{
+  "id": "pong-game",
+  "title": "Pong",
+  "description": "Full-page Pong: 1 player against a beatable computer or 2 players on one device. Keyboard (W/S, arrows) and touch drag, first to 11 wins, pause (P/Esc) and Web Audio beeps (M mutes).",
+  "defaultConfig": {}
+}
