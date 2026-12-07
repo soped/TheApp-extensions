@@ -1,0 +1,6 @@
+{
+  "id": "shoppinglist-plan",
+  "title": "Weekly dinner plan",
+  "description": "Monday-Sunday dinner plan with servings per day, auto-fill favouring offers and what is at home, cooked marking and one-step shopping list generation; trips per week and store threshold settings.",
+  "defaultConfig": { "title": "Weekly dinner plan" }
+}

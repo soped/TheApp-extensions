@@ -1,0 +1,6 @@
+{
+  "id": "shoppinglist-recipes",
+  "title": "Recipes",
+  "description": "Danish dinner catalogue and your own recipes: search, scale by servings, favourite, paste plain text and correct the parsed ingredients, edit and delete; add to the list or weekly plan.",
+  "defaultConfig": { "title": "Recipes" }
+}

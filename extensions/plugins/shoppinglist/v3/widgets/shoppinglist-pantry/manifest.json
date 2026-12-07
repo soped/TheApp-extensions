@@ -1,0 +1,6 @@
+{
+  "id": "shoppinglist-pantry",
+  "title": "Pantry",
+  "description": "What is at home, filled by ticking off the shopping list and emptied by cooking; use-soon hints from estimated shelf life and a quick still have / gone check.",
+  "defaultConfig": { "title": "Pantry" }
+}

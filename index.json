@@ -690,6 +690,132 @@
           }
         ],
         "requirements": []
+      },
+      "v3": {
+        "organization": "6a31a00e0aa1a675651ab1b0",
+        "app": "shoppinglist",
+        "published_at": "2026-12-07T21:48:19Z",
+        "checksum": "2429d6e25e1d2c4191bb330440efa4f37b7d57776468bdf53a082a71c43fccd6",
+        "api": [
+          {
+            "plugin": "Deals",
+            "access": "private",
+            "roles": [],
+            "description": "Best current deal and store for each shopping list item",
+            "methods": [
+              "GET"
+            ]
+          },
+          {
+            "plugin": "Items",
+            "access": "private",
+            "roles": [],
+            "description": "Shopping list items: add, check off, remove and add recipes' ingredients",
+            "methods": [
+              "GET",
+              "POST"
+            ]
+          },
+          {
+            "plugin": "Offers",
+            "access": "private",
+            "roles": [],
+            "description": "Current weekly offers of Netto, Rema 1000, F\u00f8tex and Kvickly",
+            "methods": [
+              "GET",
+              "POST"
+            ]
+          },
+          {
+            "plugin": "Pantry",
+            "access": "private",
+            "roles": [],
+            "description": "Pantry that follows the shopping list and cooking, with use-soon hints and a quick check",
+            "methods": [
+              "GET",
+              "POST"
+            ]
+          },
+          {
+            "plugin": "Plan",
+            "access": "private",
+            "roles": [],
+            "description": "Weekly dinner plan: days, servings, auto-fill, cooked and shopping list generation",
+            "methods": [
+              "GET",
+              "POST"
+            ]
+          },
+          {
+            "plugin": "Recipes",
+            "access": "private",
+            "roles": [],
+            "description": "Danish recipe catalogue and personal recipes: browse, scale, favourite, paste and edit",
+            "methods": [
+              "GET",
+              "POST"
+            ]
+          },
+          {
+            "plugin": "Roulette",
+            "access": "private",
+            "roles": [],
+            "description": "Spin a dinner: random, from what you have, or from this week's offers",
+            "methods": [
+              "GET",
+              "POST"
+            ]
+          },
+          {
+            "plugin": "Trips",
+            "access": "private",
+            "roles": [],
+            "description": "Shopping trips per week with the fewest stores for the best savings",
+            "methods": [
+              "GET",
+              "POST"
+            ]
+          }
+        ],
+        "services": [],
+        "widgets": [
+          {
+            "widget": "shoppinglist-list",
+            "title": "Shopping list",
+            "description": "Add, check off and remove shopping list items; each item shows its best current deal and which store has it (Netto, Rema 1000, F\u00f8tex, Kvickly), a sale badge and the recipes that need it. Checked items go to the pantry. Clear all (confirmed, with undo) starts over."
+          },
+          {
+            "widget": "shoppinglist-offers",
+            "title": "Weekly offers",
+            "description": "This week's offers from Netto, Rema 1000, F\u00f8tex and Kvickly, cheapest first, with store filter, search, source status and a manual refresh."
+          },
+          {
+            "widget": "shoppinglist-pantry",
+            "title": "Pantry",
+            "description": "What is at home, filled by ticking off the shopping list and emptied by cooking; use-soon hints from estimated shelf life and a quick still have / gone check."
+          },
+          {
+            "widget": "shoppinglist-plan",
+            "title": "Weekly dinner plan",
+            "description": "Monday-Sunday dinner plan with servings per day, auto-fill favouring offers and what is at home, cooked marking and one-step shopping list generation; trips per week and store threshold settings."
+          },
+          {
+            "widget": "shoppinglist-recipes",
+            "title": "Recipes",
+            "description": "Danish dinner catalogue and your own recipes: search, scale by servings, favourite, paste plain text and correct the parsed ingredients, edit and delete; add to the list or weekly plan."
+          },
+          {
+            "widget": "shoppinglist-roulette",
+            "title": "What's for dinner?",
+            "description": "Spin a dinner: random, cook from what you have, or on sale this week. Shows covered and missing ingredients with offers (store, price, valid until); reroll, keep, add missing to the list or to the weekly plan."
+          },
+          {
+            "widget": "shoppinglist-trips",
+            "title": "Shopping trips",
+            "description": "Each shopping trip of the week split over the fewest stores for the best savings, with 1, 2 and 3 store alternatives, totals and savings. Clear all (confirmed, with undo) removes the planned trips; list items stay."
+          }
+        ],
+        "requirements": []
       }
     },
     "text": {

@@ -1,0 +1,6 @@
+{
+  "id": "shoppinglist-offers",
+  "title": "Weekly offers",
+  "description": "This week's offers from Netto, Rema 1000, Føtex and Kvickly, cheapest first, with store filter, search, source status and a manual refresh.",
+  "defaultConfig": { "title": "Weekly offers", "store": "" }
+}
