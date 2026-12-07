@@ -1,0 +1,6 @@
+{
+  "id": "shoppinglist-roulette",
+  "title": "What's for dinner?",
+  "description": "Spin a dinner: random, cook from what you have, or on sale this week. Shows covered and missing ingredients with offers (store, price, valid until); reroll, keep, add missing to the list or to the weekly plan.",
+  "defaultConfig": { "title": "What's for dinner?", "mode": "random" }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "shoppinglist-trips",
+  "title": "Shopping trips",
+  "description": "Each shopping trip of the week split over the fewest stores for the best savings, with 1, 2 and 3 store alternatives, totals and savings.",
+  "defaultConfig": { "title": "Shopping trips" }
+}
