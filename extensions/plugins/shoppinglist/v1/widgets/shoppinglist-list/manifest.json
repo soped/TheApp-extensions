@@ -1,0 +1,6 @@
+{
+  "id": "shoppinglist-list",
+  "title": "Shopping list",
+  "description": "Add, check off and remove shopping list items; each item shows its best current deal and which store has it (Netto, Rema 1000, Føtex, Kvickly).",
+  "defaultConfig": { "title": "Shopping list" }
+}

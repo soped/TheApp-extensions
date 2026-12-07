@@ -514,6 +514,59 @@
         "requirements": []
       }
     },
+    "shoppinglist": {
+      "v1": {
+        "organization": "6a31a00e0aa1a675651ab1b0",
+        "app": "shoppinglist",
+        "published_at": "2026-12-07T14:35:09Z",
+        "checksum": "899a9c3c0e644cb26d09f245cbdddffb7c7461648e1baadd6087b7c0627da574",
+        "api": [
+          {
+            "plugin": "Deals",
+            "access": "private",
+            "roles": [],
+            "description": "Best current deal and store for each shopping list item",
+            "methods": [
+              "GET"
+            ]
+          },
+          {
+            "plugin": "Items",
+            "access": "private",
+            "roles": [],
+            "description": "Shopping list items: add, check off and remove",
+            "methods": [
+              "GET",
+              "POST"
+            ]
+          },
+          {
+            "plugin": "Offers",
+            "access": "private",
+            "roles": [],
+            "description": "Current weekly offers of Netto, Rema 1000, F\u00f8tex and Kvickly",
+            "methods": [
+              "GET",
+              "POST"
+            ]
+          }
+        ],
+        "services": [],
+        "widgets": [
+          {
+            "widget": "shoppinglist-list",
+            "title": "Shopping list",
+            "description": "Add, check off and remove shopping list items; each item shows its best current deal and which store has it (Netto, Rema 1000, F\u00f8tex, Kvickly)."
+          },
+          {
+            "widget": "shoppinglist-offers",
+            "title": "Weekly offers",
+            "description": "This week's offers from Netto, Rema 1000, F\u00f8tex and Kvickly, cheapest first, with store filter, search, source status and a manual refresh."
+          }
+        ],
+        "requirements": []
+      }
+    },
     "text": {
       "v1": {
         "organization": null,
